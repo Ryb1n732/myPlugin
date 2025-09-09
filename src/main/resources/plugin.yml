@@ -1,0 +1,4 @@
+name: myPlugin
+version: '1.0-SNAPSHOT'
+main: org.myPlugin.myPlugin.MyPlugin
+api-version: '1.21'
